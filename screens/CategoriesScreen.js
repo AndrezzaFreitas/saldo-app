@@ -74,7 +74,7 @@ export default function CategoriesScreen({
         transactions={transactions}
         onDelete={onDeleteCategory}
       />
-      <Text style={styles.footerText}>Feito para cuidar bem do seu dinheiro. <Text style={styles.footerBrand}>saldo.</Text></Text>
+      <Text style={styles.footerText}>Desenvolvido por. <Text style={styles.footerBrand}>Andreza Freitas.</Text></Text>
     </>
   );
 }

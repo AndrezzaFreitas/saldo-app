@@ -163,7 +163,7 @@ export default function DashboardScreen({
           <View><Text style={styles.adviceTitle}>Pequenos passos fazem diferença</Text><Text style={styles.adviceText}>Veja os gastos por categoria e encontre onde ajustar no próximo mês.</Text></View>
         </View>
       ) : null}
-      <Text style={styles.footerText}>Feito para cuidar bem do seu dinheiro. <Text style={styles.footerBrand}>saldo.</Text></Text>
+      <Text style={styles.footerText}>Denvolvido por. <Text style={styles.footerBrand}>Andreza Freitas.</Text></Text>
     </>
   );
 }
